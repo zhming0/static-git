@@ -1,7 +1,7 @@
 # Git server for scripts/matrix-test.sh: HTTPS with a private CA (optionally
 # with basic auth), SSH, and an HTTP proxy. See entrypoint.sh.
 # renovate: datasource=docker depName=alpine
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 # renovate: datasource=golang-version depName=go
 ARG GO_VERSION=1.27.4
 

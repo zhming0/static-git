@@ -7,7 +7,7 @@
 # Versions live in versions.env. ALPINE_VERSION must match it; the base stage
 # checks that. GO_VERSION must match mise.toml; the launcher CI step checks that.
 # renovate: datasource=docker depName=alpine
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 # renovate: datasource=golang-version depName=go
 ARG GO_VERSION=1.27.4
 
